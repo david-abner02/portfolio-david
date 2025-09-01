@@ -1,0 +1,319 @@
+* {
+    box-sizing: border-box;
+}
+
+/*formatação do body*/
+body {
+    margin: 0px;
+    font-family: Gotham, Montserrat;
+    background-color: #f6f6fd
+}
+
+/*Container principal de navegação*/
+.menu-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #000;
+  height: 100px;
+  margin-bottom: 50px;
+  padding-right: 90px;
+}
+
+/*formatação do "MEU PORTFOLIO" do container principal*/
+.meuportfolio {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+/*Container dos links*/
+.links {
+  display: flex;
+  list-style: none;
+  margin: 0px 30px;
+  padding: 0;
+  gap: 25px;
+}
+
+/*formatação dos links*/
+.links a {
+  display: inline-block;
+  padding: 8px 12px;
+  background: transparent;
+  text-decoration: none;
+  border-radius: 5px;
+  text-decoration: none;         
+  color: #a9a9a9;                
+  font-size: 17px;       
+  transition: color 0.3s, background-color 0.3s;
+}
+
+/*efeito ao passar o mouse sobre o link*/
+.links a:hover {
+  color: white;  
+  background-color: #222;
+  cursor: pointer;
+}
+
+/*formatação do titulo principal*/
+.tituloprincipal {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 400;
+  margin-top: 90px;
+}
+
+/*texto sobre mim*/
+.texto { 
+  margin-left: 150px;
+  margin-right: 150px;
+  font-size: 20px;
+  font-weight: 300;
+}
+
+/*foto de perfil*/
+.foto-perfil2 {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 15px;
+}
+
+/*container para centralizar*/
+.container {
+  display: flex;          
+  gap: 30px;             
+  padding: 40px;          
+  background-color: transparent; 
+  max-width: 1400px;       
+  margin: 40px auto;
+}
+
+/*info pessoal*/
+.info-pessoal {
+    width: 100%;
+    max-width: 400px;
+    position: absolute;
+    padding-top: 185px;
+}
+
+/*linha de informação*/
+.info-item {
+    margin-bottom: 25px;
+}
+
+/*nome, data de nascimento e email*/
+.id {
+    display: block;
+    font-weight: 700; 
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 5px; 
+    letter-spacing: 1px; 
+}
+
+/*resposta*/
+.id-resposta {
+    margin: 0;
+    font-size: 16px; 
+    color: #596066; 
+}
+
+
+
+/* FORMAÇÂO */
+
+
+
+/*distancia do h1 para o cabeçalho*/
+.formacao {
+  margin-top: 50px;
+}
+
+/*formatação do subtitulo*/
+.resumo{
+  text-align: center;
+  font-size: 20px;
+}
+
+/*formatação da timeline*/
+.timeline {
+    border-left: 3px solid #333;
+    padding-left: 20px;
+    margin: 20px auto;
+    max-width: 425px;
+    margin-bottom: 60px;
+}
+
+/*margin para separar as informações*/
+.formacoes {
+    margin-bottom: 20px;
+}
+
+/*mudança de cor do h3*/
+.formacoes h3 {
+    color: #333;
+}
+
+/*formatação da linha de separação das informações*/
+.instituicao { 
+  border-bottom: 2px solid;
+  width: 400px;
+}
+
+/*formatação do h3*/
+.instituicao h3 {
+  margin-top: 50px;
+  color: #000044;
+}
+
+/*mudança de cor da data de inciotermino e do subtitulo*/
+.iniciotermino, .resumo {
+  color: #666
+}
+
+
+
+/*PORTFÓLIO*/
+
+
+
+/*container para organizar*/
+.portfolio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-self:center;
+    width: 1500px;
+    margin-left: 50px;
+}
+
+/*card portfólio*/
+.projeto {
+    background: rgb(226, 226, 226);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 450px;
+}
+
+/*formatação da imagem*/
+.projeto img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/*formatação do link*/
+.projeto a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #444;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/*efeito ao passar o mouse sobre o link*/
+.projeto a:hover {
+    background: #666;
+    color: black;
+}
+
+/*margin distanciar mais as imagens*/
+.ferias img {
+  margin: 30px 0px;
+}
+
+/*margin imagem phyton*/
+.phyton img {
+  margin: 60px 0px
+}
+
+
+
+/*CONTATO*/
+
+
+
+/*container para organizar*/
+.container-contato {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 600px;
+  margin: 0px;
+}
+
+/*container de organização do form*/
+.div-form {
+  display: grid;
+  background-color: #222;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  width: 700px;
+  height: 750px;
+}
+
+/*formatação do input e textarea*/
+input, textarea {
+  font-size: 16px;
+  padding: 10px 10px 10px 5px;
+  display: block;
+  width: 300px;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #515151;
+  background-color: transparent;
+  color: #ffffff;
+  font-family: gotham;
+  font-weight: 300;
+}
+
+/*formatação do botão*/
+button {
+  width: 80px;
+  height: 30px;
+  font-size: 15px;
+  font-family: gotham;
+  font-weight: Montserrat;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #999;
+  cursor: pointer;
+}
+
+/*subtitulo*/
+.subtitulo {
+  text-align: center;
+  font-weight: 300;
+  color: #bbb; 
+}
+
+/*formatação do formulario*/
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*titulo*/
+.contato {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 400;
+  margin: 0px;
+}
+
+
